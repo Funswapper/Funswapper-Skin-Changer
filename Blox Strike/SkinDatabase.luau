@@ -41,6 +41,7 @@ local Database = {
 					Type = "Custom",
 					WeaponType = "Melee",
 					AnimationType = "Game",
+					ViewmodelType = "Custom"
 				},
 			},
 		},
