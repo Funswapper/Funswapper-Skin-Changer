@@ -47,3 +47,5 @@ local Database = {
 		},
 	},
 }
+
+return Database
