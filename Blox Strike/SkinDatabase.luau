@@ -43,6 +43,48 @@ local Database = {
 					AnimationType = "Game",
 					ViewmodelType = "Custom"
 				},
+
+				["Yoru's Stylish Butterfly Comb"] = {
+					Name = "Butterfly Knife",
+					Skin = "Yoru's Stylish Butterfly Comb",
+					Icon = "Blox%20Strike/Icons/Yoru's%20Stylish%20Butterfly%20Comb/Stock.png",
+					CharmSlots = 0,
+					AllWears = { "Factory New" },
+					Textures = {
+						["Factory New"] = {
+							Butter1 = {
+								Color = "Blox%20Strike/Textures/Yoru's%20Stylish%20Butterfly%20Comb/Factory%20New/Main.png",
+								Roughness = "",
+								Metalness = "",
+								Normal = "",
+							},
+							Butter2 = {
+								Color = "Blox%20Strike/Textures/Yoru's%20Stylish%20Butterfly%20Comb/Factory%20New/Main.png",
+								Roughness = "",
+								Metalness = "",
+								Normal = "",
+							},
+							Butter3 = {
+								Color = "Blox%20Strike/Textures/Yoru's%20Stylish%20Butterfly%20Comb/Factory%20New/Main.png",
+								Roughness = "",
+								Metalness = "",
+								Normal = "",
+							},
+						},
+					},
+					Meshes = {
+						Butter1 = "Blox%20Strike/Meshes/Yoru's%20Stylish%20Butterfly%20Comb/Butter1.mesh",
+						Butter2 = "Blox%20Strike/Meshes/Yoru's%20Stylish%20Butterfly%20Comb/Butter2.mesh",
+						Butter3 = "Blox%20Strike/Meshes/Yoru's%20Stylish%20Butterfly%20Comb/Butter3.mesh",
+					},
+					CanUseStattrak = true,
+					Viewmodel = "Blox%20Strike/Viewmodels/Yoru's%20Stylish%20Butterfly%20Comb/CombVm.rbxm",
+					AnimationsFolder = "",
+					Type = "Custom",
+					WeaponType = "Melee",
+					AnimationType = "Game",
+					ViewmodelType = "Custom"
+				},
 			},
 		},
 	},
