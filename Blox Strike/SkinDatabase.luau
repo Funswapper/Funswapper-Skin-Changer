@@ -107,6 +107,9 @@ local Database = {
 					Meshes = {
 						Sword = "Blox%20Strike/Meshes/Diamond%20Sword/DiamondSword.mesh",
 					},
+					MeshSizes = {
+						Sword = Vector3.new(1.672, 0.148, 3.345);
+					},
 					CanUseStattrak = true,
 					Viewmodel = "Blox%20Strike/Viewmodels/Diamond%20Sword/DiamondSwordVm.rbxm",
 					AnimationsFolder = "",
