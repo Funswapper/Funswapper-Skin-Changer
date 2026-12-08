@@ -41,7 +41,7 @@ local Database = {
 					Type = "Custom",
 					WeaponType = "Melee",
 					AnimationType = "Game",
-					ViewmodelType = "Custom"
+					ViewmodelType = "Custom",
 				},
 
 				["Yoru's Stylish Butterfly Comb"] = {
@@ -83,7 +83,37 @@ local Database = {
 					Type = "Custom",
 					WeaponType = "Melee",
 					AnimationType = "Game",
-					ViewmodelType = "Custom"
+					ViewmodelType = "Custom",
+				},
+			},
+
+			["M9 Bayonet"] = {
+				["Diamond Sword"] = {
+					Name = "M9 Bayonet",
+					Skin = "Diamond Sword",
+					Icon = "Blox%20Strike/Icons/Diamond%20Sword/DiamondSwordIcon.png",
+					CharmSlots = 0,
+					AllWears = { "Factory New" },
+					Textures = {
+						["Factory New"] = {
+							Sword = {
+								Color = "Blox%20Strike/Textures/Diamond%20Sword/Factory%20New/DiamondSword.png",
+								Roughness = "",
+								Metalness = "",
+								Normal = "",
+							},
+						},
+					},
+					Meshes = {
+						Sword = "Blox%20Strike/Meshes/Diamond%20Sword/DiamondSword.mesh",
+					},
+					CanUseStattrak = true,
+					Viewmodel = "Blox%20Strike/Viewmodels/Diamond%20Sword/DiamondSwordVm.rbxm",
+					AnimationsFolder = "",
+					Type = "Custom",
+					WeaponType = "Melee",
+					AnimationType = "Game",
+					ViewmodelType = "Custom",
 				},
 			},
 		},
