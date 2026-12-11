@@ -35,6 +35,11 @@ local Database = {
 						Butter1 = "Blox%20Strike/Meshes/CS2%20Butterfly%20Knife/Butter1.mesh",
 						Butter2 = "Blox%20Strike/Meshes/CS2%20Butterfly%20Knife/Butter2.mesh",
 					},
+					MeshSizes = {
+						ButterBite = Vector3.new(0.097, 1.695, 0.447),
+						Butter1 = Vector3.new(0.186, 1.673, 0.491),
+						Butter2 = Vector3.new(0.186, 1.646, 0.389),
+					},
 					CanUseStattrak = true,
 					Viewmodel = "Blox%20Strike/Viewmodels/CS2%20Butterfly%20Knife/CS2%20Butterfly%20VM.rbxm",
 					AnimationsFolder = "",
@@ -77,6 +82,11 @@ local Database = {
 						Butter2 = "Blox%20Strike/Meshes/Yoru's%20Stylish%20Butterfly%20Comb/Butter2.mesh",
 						Butter3 = "Blox%20Strike/Meshes/Yoru's%20Stylish%20Butterfly%20Comb/Butter3.mesh",
 					},
+					MeshSizes = {
+						Butter1 = Vector3.new(1.064, 0.485, 1.365),
+						Butter2 = Vector3.new(1.01, 0.559, 1.284),
+						Butter3 = Vector3.new(1.011, 0.558, 1.285),
+					},
 					CanUseStattrak = true,
 					Viewmodel = "Blox%20Strike/Viewmodels/Yoru's%20Stylish%20Butterfly%20Comb/CombVm.rbxm",
 					AnimationsFolder = "",
@@ -93,7 +103,7 @@ local Database = {
 					Skin = "Diamond Sword",
 					Icon = "Blox%20Strike/Icons/Diamond%20Sword/DiamondSwordIcon.png",
 					CharmSlots = 0,
-					AllWears = {"Factory New"},
+					AllWears = { "Factory New" },
 					Textures = {
 						["Factory New"] = {
 							Sword = {
@@ -108,7 +118,7 @@ local Database = {
 						Sword = "Blox%20Strike/Meshes/Diamond%20Sword/DiamondSword.mesh",
 					},
 					MeshSizes = {
-						Sword = Vector3.new(1.672, 0.148, 3.345);
+						Sword = Vector3.new(1.672, 0.148, 3.345),
 					},
 					CanUseStattrak = true,
 					Viewmodel = "Blox%20Strike/Viewmodels/Diamond%20Sword/DiamondSwordVm.rbxm",
